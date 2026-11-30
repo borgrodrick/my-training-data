@@ -67,13 +67,13 @@
     "quick_stats": {
       "total_training_hours": 2.02,
       "total_training_formatted": "2h1m",
-      "total_activities": 7,
+      "total_activities": 8,
       "total_tss": 123
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-30T01:33:39.347862",
+    "last_updated": "2026-11-30T10:39:28.094306",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.117"
@@ -109,41 +109,41 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 40.7,
-        "delta_pct": null
+        "status": "green",
+        "value": 50.0,
+        "baseline_7d": 42.0,
+        "delta_pct": 19.0
       },
       "rhr": {
-        "status": "amber",
-        "value": 58,
-        "baseline_7d": 54.6,
-        "delta_bpm": 3.4
+        "status": "green",
+        "value": 52,
+        "baseline_7d": 53.7,
+        "delta_bpm": -1.7
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "green",
+        "hours": 7.23,
+        "quality": 3
       },
       "acwr": {
         "status": "green",
         "value": 0.71
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 1.26
+        "status": "green",
+        "value": 1.23,
+        "value_yesterday": 1.2
       },
       "tsb": {
         "status": "green",
-        "value": 10.1
+        "value": 16.7
       }
     },
     "signal_summary": {
-      "green": 2,
-      "amber": 1,
+      "green": 6,
+      "amber": 0,
       "red": 0,
-      "unavailable": 3
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Base",
@@ -153,7 +153,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 2 green, 1 amber (threshold 2), 0 red.",
+    "reason": "P3 green light. 6 green, 0 amber (threshold 2), 0 red.",
     "alarm_refs": []
   },
   "history": {
@@ -167,7 +167,7 @@
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
     "total_duration_decimal_hours": 2.02,
-    "total_activities": 7,
+    "total_activities": 8,
     "by_activity_type": {
       "GravelRide": {
         "duration_decimal_hours": 0.65,
@@ -207,7 +207,7 @@
       },
       "Unknown": {
         "duration_decimal_hours": 0.0,
-        "count": 3,
+        "count": 4,
         "tss": 0,
         "distance_km": 0.0,
         "display": {
@@ -233,10 +233,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 38.53,
-      "atl": 28.45,
-      "tsb": 10.08,
-      "ramp_rate": -1.48,
+      "ctl": 36.88,
+      "atl": 20.14,
+      "tsb": 16.74,
+      "ramp_rate": -3.14,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -288,12 +288,12 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 58,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_score": null,
+      "resting_hr": 52,
+      "hrv": 50.0,
+      "sleep_quality": 3,
+      "sleep_hours": 7.23,
+      "sleep_formatted": "7h13m",
+      "sleep_score": 72.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -310,7 +310,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 103,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -322,14 +322,14 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 1.26,
-    "hrv_baseline_7d": 40.7,
-    "rhr_baseline_7d": 54.6,
-    "hrv_baseline_28d": 41.1,
-    "rhr_baseline_28d": 53.6,
-    "latest_hrv": null,
-    "latest_rhr": 58,
+    "recovery_index": 1.23,
+    "recovery_index_yesterday": 1.2,
+    "hrv_baseline_7d": 42.0,
+    "rhr_baseline_7d": 53.7,
+    "hrv_baseline_28d": 41.5,
+    "rhr_baseline_28d": 53.4,
+    "latest_hrv": 50.0,
+    "latest_rhr": 52,
     "acwr": 0.71,
     "acwr_interpretation": "undertraining",
     "monotony": 0.68,
@@ -341,7 +341,7 @@
     "multi_sport_detected": true,
     "strain": 84.0,
     "stress_tolerance": 1.2,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 1.0,
     "tss_7d_total": 123.0,
     "tss_28d_total": 692.0,
     "zone_distribution_7d": {
@@ -670,24 +670,26 @@
       },
       "dfa_a1_profile": null
     },
-    "consistency_index": 0.67,
+    "consistency_index": 0.71,
     "consistency_details": {
-      "planned_days": 6,
-      "completed_days": 4,
-      "matched_days": 4,
+      "planned_days": 7,
+      "completed_days": 5,
+      "matched_days": 5,
       "planned_dates": [
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
       "completed_dates": [
         "2026-11-24",
         "2026-11-25",
         "2026-11-27",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ]
     },
     "phase_detection": {
@@ -742,13 +744,13 @@
     "p_max": 827,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-30T01:33:39.347016",
+    "calculation_timestamp": "2026-11-30T10:39:28.093406",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 7,
-      "activities_28d": 20,
-      "planned_workouts_7d": 9,
+      "activities_7d": 8,
+      "activities_28d": 21,
+      "planned_workouts_7d": 10,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 0
@@ -756,6 +758,57 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "21173436145",
+      "date": "2026-11-30T07:18:58",
+      "type": "Unknown",
+      "name": "",
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "avg_speed_unit": "KPH",
+      "max_speed": null,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": null,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "BFT",
+      "work_kj": null,
+      "calories": null,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 0.0,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": null,
+        "max_speed": null
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": null,
+      "has_intervals": false,
+      "has_dfa": false
+    },
     {
       "id": "21162688381",
       "date": "2026-11-29T10:11:15",
@@ -3172,13 +3225,13 @@
       "display": {
         "weight": null
       },
-      "resting_hr": 58,
-      "hrv_rmssd": null,
+      "resting_hr": 52,
+      "hrv_rmssd": 50.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 7.23,
+      "sleep_formatted": "7h13m",
+      "sleep_quality": 3,
+      "sleep_score": 72.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": null,
@@ -3198,7 +3251,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 103,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3210,6 +3263,20 @@
     }
   ],
   "planned_workouts": [
+    {
+      "id": 157633973,
+      "date": "2026-11-30",
+      "name": "Velo P2 W-A (Hypertrophy)",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 45,
+      "duration_hours": 0.15,
+      "duration_formatted": "9m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "07:00",
+      "description": "Perform in Hevy App -> Routine: \"Velo P2 W-A (Hypertrophy)\"\n\n1. Bench Press (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Lie face up on a flat bench or floor, holding dumbbells at chest level with feet flat on the floor. The Movement: Press dumbbells upward over chest until arms are extended, then lower with control until elb...\n2. Shoulder Press (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand or sit upright holding dumbbells at shoulder level with palms facing inward. The Movement: Press right dumbbell overhead while gently rotating torso to the left. Lower back down and repeat on opposite...\n3. Chest Fly (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Lie face up holding dumbbells directly above chest with palms facing each other and a slight bend in elbows. The Movement: Open arms wide to sides in an arc until chest stretches, then squeeze chest muscles...\n4. Front Raise (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand tall with your feet hip-width apart to create a solid base. Hold a dumbbell in each hand resting against the front of your thighs. Your palms should be facing your legs (a pronated grip). The Movement...\n5. Lateral Raise (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand tall with your feet hip-width apart. Hold a dumbbell in each hand hanging down at your sides. Your palms should be facing inward toward your outer thighs (a neutral grip). The Movement: Hinge forward ...\n6. Romanian Deadlift (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand with feet hip-width apart holding dumbbells in front of thighs with knees slightly soft. The Movement: Hinge at hips pushing glutes backward while keeping dumbbells close to legs until feeling hamstri...\n7. Lying Dumbbell Hamstring Curl \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Lie face down (prone) flat on an exercise mat or a bench with your legs extended. Place a dumbbell vertically by your feet and grip the handle firmly between the arches of your feet. Flex your feet toward y...\n8. Hip Thrust (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Rest upper back on a bench with knees bent at 90 degrees and dumbbell resting safely across hips. The Movement: Drive through heels and extend hips upward until torso and thighs form a straight line. Squeez...\n9. Kettlebell Swing \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand with feet wider than hip-width holding dumbbells between legs with soft knees. The Movement: Hinge at hips sending dumbbells back between thighs, then explosively snap hips forward to swing dumbbells ...\n\nStrength Phase: Anatomical Adaptation (AA)\nFocus: Velo P2 W-A (Hypertrophy)"
+    },
     {
       "id": 157633971,
       "date": "2026-12-01",
@@ -3253,18 +3320,18 @@
       "description": "Purpose: Foundation Runs are the most important type of run you can do and are the run type you should do most frequently in training. Collectively, they serve to develop aerobic fitness, endurance, running economy, and durability, and enable you to perform better in and get more benefit from your more challenging workouts.\n\nPacing Strategy:\n\n- Warm-up 5m Z1 HR\n- Active 30m Z1 HR"
     },
     {
-      "id": 157633973,
+      "id": 157633986,
       "date": "2026-12-02",
-      "name": "Velo P2 W-A (Hypertrophy)",
+      "name": "Velo P2 W-B (Hypertrophy)",
       "type": "WORKOUT",
       "sport_type": "WeightTraining",
-      "planned_tss": 45,
-      "duration_hours": 0.15,
-      "duration_formatted": "9m",
+      "planned_tss": 40,
+      "duration_hours": 0.13,
+      "duration_formatted": "8m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "07:00",
-      "description": "Perform in Hevy App -> Routine: \"Velo P2 W-A (Hypertrophy)\"\n\n1. Bench Press (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Lie face up on a flat bench or floor, holding dumbbells at chest level with feet flat on the floor. The Movement: Press dumbbells upward over chest until arms are extended, then lower with control until elb...\n2. Shoulder Press (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand or sit upright holding dumbbells at shoulder level with palms facing inward. The Movement: Press right dumbbell overhead while gently rotating torso to the left. Lower back down and repeat on opposite...\n3. Chest Fly (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Lie face up holding dumbbells directly above chest with palms facing each other and a slight bend in elbows. The Movement: Open arms wide to sides in an arc until chest stretches, then squeeze chest muscles...\n4. Front Raise (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand tall with your feet hip-width apart to create a solid base. Hold a dumbbell in each hand resting against the front of your thighs. Your palms should be facing your legs (a pronated grip). The Movement...\n5. Lateral Raise (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand tall with your feet hip-width apart. Hold a dumbbell in each hand hanging down at your sides. Your palms should be facing inward toward your outer thighs (a neutral grip). The Movement: Hinge forward ...\n6. Romanian Deadlift (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand with feet hip-width apart holding dumbbells in front of thighs with knees slightly soft. The Movement: Hinge at hips pushing glutes backward while keeping dumbbells close to legs until feeling hamstri...\n7. Lying Dumbbell Hamstring Curl \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Lie face down (prone) flat on an exercise mat or a bench with your legs extended. Place a dumbbell vertically by your feet and grip the handle firmly between the arches of your feet. Flex your feet toward y...\n8. Hip Thrust (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Rest upper back on a bench with knees bent at 90 degrees and dumbbell resting safely across hips. The Movement: Drive through heels and extend hips upward until torso and thighs form a straight line. Squeez...\n9. Kettlebell Swing \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand with feet wider than hip-width holding dumbbells between legs with soft knees. The Movement: Hinge at hips sending dumbbells back between thighs, then explosively snap hips forward to swing dumbbells ...\n\nStrength Phase: Anatomical Adaptation (AA)\nFocus: Velo P2 W-A (Hypertrophy)"
+      "description": "Perform in Hevy App -> Routine: \"Velo P2 W-B (Hypertrophy)\"\n\n1. Goblet Squat \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand with feet shoulder-width apart, holding one dumbbell vertically against chest with both hands. The Movement: Send hips back and down to lower into squat until thighs are parallel to floor, then drive ...\n2. Curtsy Lunge (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand tall holding dumbbells at sides or shoulders. The Movement: Step one foot back and across behind opposite leg, lowering hips until front thigh is parallel to floor. Step back up and repeat. Form Tips ...\n3. Standing Calf Raise (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand on edge of step or flat ground with dumbbells at sides, balls of feet supported. The Movement: Lower heels down for full stretch, then press through balls of feet to raise heels as high as possible. F...\n4. Lateral Lunge (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand with feet together holding dumbbells in hands. The Movement: Take a wide step to side, bend lunging knee while keeping trailing leg straight, and push hips back. Drive off lunging foot to return. Form...\n5. Bent Over Row (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand holding dumbbells, hinge forward at hips with flat back until torso is nearly parallel to floor. The Movement: Pull dumbbells up toward hips, driving elbows back and squeezing shoulder blades together...\n6. Pullover (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Anchor resistance band at eye level and hold handles with palms facing down or inward. The Movement: Pull band toward face/eyes while flaring elbows high and out, squeezing upper back and rear shoulders. Fo...\n7. Chest Supported Incline Row (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Anchor resistance band overhead or stand tall holding band overhead with hands wide. The Movement: Pull elbows down and back toward ribs, pulling band apart as it approaches chest level. Form Tips for Cycli...\n8. Renegade Row (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Grab pull-up bar with underhand (supinated) grip shoulder-width apart. The Movement: Pull chest up toward bar until chin clears bar. Lower down under control to full arm extension. Form Tips for Cyclists: A...\n\nStrength Phase: Anatomical Adaptation (AA)\nFocus: Velo P2 W-B (Hypertrophy)"
     },
     {
       "id": 157633977,
@@ -3293,20 +3360,6 @@
       "has_terrain": false,
       "start_time": "07:00",
       "description": "Purpose: Promote active blood circulation to accelerate muscle repair and metabolic waste clearance without inducing training stress.\n\nPacing Strategy:\n\u2022 Cadence: Keep pedals spinning smoothly at 90\u201395 RPM with minimal chain tension.\n\u2022 Discipline: Keep power strictly under 55% FTP. This should feel embarrassingly easy.\n\nTrainer Mode: Use ERG mode set to 50% FTP, or small front ring outdoors.\n\n- Active 30m 50-66%"
-    },
-    {
-      "id": 157633986,
-      "date": "2026-12-05",
-      "name": "Velo P2 W-B (Hypertrophy)",
-      "type": "WORKOUT",
-      "sport_type": "WeightTraining",
-      "planned_tss": 40,
-      "duration_hours": 0.13,
-      "duration_formatted": "8m",
-      "workout_summary": null,
-      "has_terrain": false,
-      "start_time": "07:00",
-      "description": "Perform in Hevy App -> Routine: \"Velo P2 W-B (Hypertrophy)\"\n\n1. Goblet Squat \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand with feet shoulder-width apart, holding one dumbbell vertically against chest with both hands. The Movement: Send hips back and down to lower into squat until thighs are parallel to floor, then drive ...\n2. Curtsy Lunge (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand tall holding dumbbells at sides or shoulders. The Movement: Step one foot back and across behind opposite leg, lowering hips until front thigh is parallel to floor. Step back up and repeat. Form Tips ...\n3. Standing Calf Raise (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand on edge of step or flat ground with dumbbells at sides, balls of feet supported. The Movement: Lower heels down for full stretch, then press through balls of feet to raise heels as high as possible. F...\n4. Lateral Lunge (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand with feet together holding dumbbells in hands. The Movement: Take a wide step to side, bend lunging knee while keeping trailing leg straight, and push hips back. Drive off lunging foot to return. Form...\n5. Bent Over Row (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Stand holding dumbbells, hinge forward at hips with flat back until torso is nearly parallel to floor. The Movement: Pull dumbbells up toward hips, driving elbows back and squeezing shoulder blades together...\n6. Pullover (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Anchor resistance band at eye level and hold handles with palms facing down or inward. The Movement: Pull band toward face/eyes while flaring elbows high and out, squeezing upper back and rear shoulders. Fo...\n7. Chest Supported Incline Row (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Anchor resistance band overhead or stand tall holding band overhead with hands wide. The Movement: Pull elbows down and back toward ribs, pulling band apart as it approaches chest level. Form Tips for Cycli...\n8. Renegade Row (Dumbbell) \u2014 3 sets x 8-12 reps | Rest 60s\n   Cue: The Setup: Grab pull-up bar with underhand (supinated) grip shoulder-width apart. The Movement: Pull chest up toward bar until chin clears bar. Lower down under control to full arm extension. Form Tips for Cyclists: A...\n\nStrength Phase: Anatomical Adaptation (AA)\nFocus: Velo P2 W-B (Hypertrophy)"
     },
     {
       "id": 157633989,
@@ -3349,9 +3402,9 @@
     "total_training_hours": 2.02,
     "total_training_formatted": "2h1m",
     "total_tss": 123,
-    "activities_count": 7,
-    "avg_hrv": 40.7,
-    "avg_resting_hr": 54.6
+    "activities_count": 8,
+    "avg_hrv": 42.0,
+    "avg_resting_hr": 53.7
   },
   "race_calendar": {
     "next_race": null,
