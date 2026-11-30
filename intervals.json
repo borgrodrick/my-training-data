@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:39:28.090736",
+  "generated_at": "2026-11-30T23:44:37.440074",
   "version": "3.117",
   "script_hash": "ab26e5fd38f4",
   "scan_hours": 72,
@@ -1241,6 +1241,75 @@
           "zone": 1,
           "training_load": 5.816806,
           "decoupling": 4.1841736
+        }
+      ]
+    },
+    {
+      "activity_id": "i216557323",
+      "date": "2026-11-30",
+      "start_datetime": "2026-11-30T16:55:17",
+      "type": "TrailRun",
+      "name": "Affoltern am Albis Trail Running",
+      "interval_summary": [
+        "1x 5m43s 111bpm",
+        "2x 6m44s 148bpm",
+        "2x 5m51s 151bpm",
+        "1x 1m54s 158bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "343s@111bpm79rpm",
+          "duration_secs": 343,
+          "avg_hr": 111,
+          "max_hr": 135,
+          "avg_cadence": 79.18367,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "404s@148bpm80rpm",
+          "duration_secs": 409,
+          "avg_hr": 145,
+          "max_hr": 166,
+          "avg_cadence": 80.877754,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "404s@148bpm80rpm",
+          "duration_secs": 398,
+          "avg_hr": 151,
+          "max_hr": 168,
+          "avg_cadence": 78.909546,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "351s@151bpm76rpm",
+          "duration_secs": 350,
+          "avg_hr": 148,
+          "max_hr": 159,
+          "avg_cadence": 77.38,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "351s@151bpm76rpm",
+          "duration_secs": 352,
+          "avg_hr": 153,
+          "max_hr": 166,
+          "avg_cadence": 74.34659,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "114s@158bpm77rpm",
+          "duration_secs": 114,
+          "avg_hr": 158,
+          "max_hr": 164,
+          "avg_cadence": 76.67544,
+          "zone": 2
         }
       ]
     }

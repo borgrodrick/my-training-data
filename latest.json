@@ -65,15 +65,15 @@
       "menstrual": "menstrual_phase and menstrual_phase_predicted are not on the 1-4 scale. Values: PERIOD, FOLLICULAR, OVULATION, LUTEAL, etc."
     },
     "quick_stats": {
-      "total_training_hours": 2.02,
-      "total_training_formatted": "2h1m",
-      "total_activities": 8,
-      "total_tss": 123
+      "total_training_hours": 2.57,
+      "total_training_formatted": "2h33m",
+      "total_activities": 9,
+      "total_tss": 159
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-30T10:39:28.094306",
+    "last_updated": "2026-11-30T23:44:37.896771",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.117"
@@ -127,7 +127,7 @@
       },
       "acwr": {
         "status": "green",
-        "value": 0.71
+        "value": 0.87
       },
       "ri": {
         "status": "green",
@@ -136,7 +136,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 16.7
+        "value": 12.8
       }
     },
     "signal_summary": {
@@ -166,8 +166,8 @@
   "summary": {
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 2.02,
-    "total_activities": 8,
+    "total_duration_decimal_hours": 2.57,
+    "total_activities": 9,
     "by_activity_type": {
       "GravelRide": {
         "duration_decimal_hours": 0.65,
@@ -205,6 +205,18 @@
           }
         }
       },
+      "TrailRun": {
+        "duration_decimal_hours": 0.54,
+        "count": 1,
+        "tss": 36,
+        "distance_km": 5.3,
+        "display": {
+          "distance": {
+            "value": 5.3,
+            "unit": "km"
+          }
+        }
+      },
       "Unknown": {
         "duration_decimal_hours": 0.0,
         "count": 4,
@@ -233,10 +245,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 36.88,
-      "atl": 20.14,
-      "tsb": 16.74,
-      "ramp_rate": -3.14,
+      "ctl": 37.72,
+      "atl": 24.93,
+      "tsb": 12.79,
+      "ramp_rate": -2.29,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -244,7 +256,7 @@
       "w_prime": 19098,
       "w_prime_kj": 19.1,
       "p_max": 827,
-      "vo2max": null,
+      "vo2max": 52.0,
       "sports": {
         "cycling": {
           "lthr": 170,
@@ -310,7 +322,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 103,
+      "steps": 9542,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -330,81 +342,81 @@
     "rhr_baseline_28d": 53.4,
     "latest_hrv": 50.0,
     "latest_rhr": 52,
-    "acwr": 0.71,
-    "acwr_interpretation": "undertraining",
-    "monotony": 0.68,
+    "acwr": 0.87,
+    "acwr_interpretation": "optimal",
+    "monotony": 0.9,
     "monotony_interpretation": "normal",
-    "primary_sport": "cycling",
+    "primary_sport": "run",
     "primary_sport_monotony": null,
     "primary_sport_tss_7d": 71.0,
-    "effective_monotony": 0.68,
+    "effective_monotony": 0.9,
     "multi_sport_detected": true,
-    "strain": 84.0,
-    "stress_tolerance": 1.2,
-    "load_recovery_ratio": 1.0,
-    "tss_7d_total": 123.0,
-    "tss_28d_total": 692.0,
+    "strain": 143.0,
+    "stress_tolerance": 1.6,
+    "load_recovery_ratio": 1.3,
+    "tss_7d_total": 159.0,
+    "tss_28d_total": 728.0,
     "zone_distribution_7d": {
-      "z1_hours": 0.83,
-      "z2_hours": 0.75,
-      "z3_hours": 0.15,
+      "z1_hours": 1.02,
+      "z2_hours": 1.02,
+      "z3_hours": 0.23,
       "z4_plus_hours": 0.29,
-      "total_hours": 2.02,
+      "total_hours": 2.57,
       "zone_basis": "mixed"
     },
-    "grey_zone_percentage": 7.6,
+    "grey_zone_percentage": 8.9,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
-    "quality_intensity_percentage": 14.5,
+    "quality_intensity_percentage": 11.4,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
-    "easy_time_ratio": 0.78,
+    "easy_time_ratio": 0.8,
     "easy_time_ratio_note": "Easy time (Z1+Z2) / Total - target ~80% in polarized training",
     "hard_days_this_week": 0,
     "hard_days_note": "Power ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. HR fallback (when no power): z4+ >= 10min, z5+ >= 5min. Per Seiler 3-zone model + Foster. HR-based days flagged with intensity_basis: hr",
     "seiler_tid_7d": {
-      "z1_seconds": 5669,
-      "z2_seconds": 553,
+      "z1_seconds": 7358,
+      "z2_seconds": 826,
       "z3_seconds": 1057,
-      "z1_pct": 77.9,
-      "z2_pct": 7.6,
-      "z3_pct": 14.5,
-      "polarization_index": 2.17,
+      "z1_pct": 79.6,
+      "z2_pct": 8.9,
+      "z3_pct": 11.4,
+      "polarization_index": 2.01,
       "classification": "Polarized",
       "zone_basis": "mixed"
     },
     "seiler_tid_7d_primary": {
-      "z1_seconds": 2683,
-      "z2_seconds": 133,
-      "z3_seconds": 1051,
-      "z1_pct": 69.4,
-      "z2_pct": 3.4,
-      "z3_pct": 27.2,
-      "polarization_index": 2.74,
-      "classification": "Polarized",
-      "zone_basis": "power",
-      "sport": "cycling"
+      "z1_seconds": 3258,
+      "z2_seconds": 558,
+      "z3_seconds": 6,
+      "z1_pct": 85.2,
+      "z2_pct": 14.6,
+      "z3_pct": 0.2,
+      "polarization_index": null,
+      "classification": "Base",
+      "zone_basis": "hr",
+      "sport": "run"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 32762,
-      "z2_seconds": 3827,
+      "z1_seconds": 34451,
+      "z2_seconds": 4100,
       "z3_seconds": 6861,
-      "z1_pct": 75.4,
-      "z2_pct": 8.8,
-      "z3_pct": 15.8,
-      "polarization_index": 2.13,
+      "z1_pct": 75.9,
+      "z2_pct": 9.0,
+      "z3_pct": 15.1,
+      "polarization_index": 2.1,
       "classification": "Polarized",
       "zone_basis": "mixed"
     },
     "seiler_tid_28d_primary": {
-      "z1_seconds": 17947,
-      "z2_seconds": 822,
-      "z3_seconds": 4105,
-      "z1_pct": 78.5,
-      "z2_pct": 3.6,
-      "z3_pct": 17.9,
-      "polarization_index": 2.59,
-      "classification": "Polarized",
-      "zone_basis": "mixed",
-      "sport": "cycling"
+      "z1_seconds": 8455,
+      "z2_seconds": 3143,
+      "z3_seconds": 2756,
+      "z1_pct": 58.9,
+      "z2_pct": 21.9,
+      "z3_pct": 19.2,
+      "polarization_index": null,
+      "classification": "Pyramidal",
+      "zone_basis": "hr",
+      "sport": "run"
     },
     "capability": {
       "durability": {
@@ -438,9 +450,9 @@
       "tid_comparison": {
         "classification_7d": "Polarized",
         "classification_28d": "Polarized",
-        "pi_7d": 2.17,
-        "pi_28d": 2.13,
-        "pi_delta": 0.04,
+        "pi_7d": 2.01,
+        "pi_28d": 2.1,
+        "pi_delta": -0.09,
         "drift": "consistent",
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       },
@@ -527,53 +539,6 @@
         },
         "weight_kg": 78.7,
         "weight_source": "athlete_profile",
-        "rowing": {
-          "anchors": {
-            "60s": {
-              "actual_watts": 87,
-              "actual_wpkg": 1.11,
-              "actual_hr": null,
-              "pct_lthr": null,
-              "source": "observed"
-            },
-            "120s": {
-              "actual_watts": 86,
-              "actual_wpkg": 1.09,
-              "actual_hr": null,
-              "pct_lthr": null,
-              "source": "observed"
-            },
-            "300s": {
-              "actual_watts": 77,
-              "actual_wpkg": 0.98,
-              "actual_hr": null,
-              "pct_lthr": null,
-              "source": "observed"
-            },
-            "600s": {
-              "actual_watts": 73,
-              "actual_wpkg": 0.93,
-              "actual_hr": null,
-              "pct_lthr": null,
-              "source": "observed"
-            },
-            "1200s": {
-              "actual_watts": 69,
-              "actual_wpkg": 0.88,
-              "actual_hr": null,
-              "pct_lthr": null,
-              "source": "observed"
-            },
-            "1800s": {
-              "actual_watts": null,
-              "actual_wpkg": null,
-              "actual_hr": null,
-              "pct_lthr": null,
-              "source": null
-            }
-          },
-          "coverage_ratio": 0.83
-        },
         "cycling": {
           "anchors": {
             "300s": {
@@ -666,6 +631,53 @@
           "w_prime_used": 19098,
           "ftp_staleness_days": 124,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
+        },
+        "rowing": {
+          "anchors": {
+            "60s": {
+              "actual_watts": 87,
+              "actual_wpkg": 1.11,
+              "actual_hr": null,
+              "pct_lthr": null,
+              "source": "observed"
+            },
+            "120s": {
+              "actual_watts": 86,
+              "actual_wpkg": 1.09,
+              "actual_hr": null,
+              "pct_lthr": null,
+              "source": "observed"
+            },
+            "300s": {
+              "actual_watts": 77,
+              "actual_wpkg": 0.98,
+              "actual_hr": null,
+              "pct_lthr": null,
+              "source": "observed"
+            },
+            "600s": {
+              "actual_watts": 73,
+              "actual_wpkg": 0.93,
+              "actual_hr": null,
+              "pct_lthr": null,
+              "source": "observed"
+            },
+            "1200s": {
+              "actual_watts": 69,
+              "actual_wpkg": 0.88,
+              "actual_hr": null,
+              "pct_lthr": null,
+              "source": "observed"
+            },
+            "1800s": {
+              "actual_watts": null,
+              "actual_wpkg": null,
+              "actual_hr": null,
+              "pct_lthr": null,
+              "source": null
+            }
+          },
+          "coverage_ratio": 0.83
         }
       },
       "dfa_a1_profile": null
@@ -704,7 +716,7 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 0.54,
+          "planned_tss_delta": 2.44,
           "hard_sessions_planned": 1,
           "current_week_hard_days_completed": 0,
           "current_week_hard_days_total": 1,
@@ -743,13 +755,13 @@
     "w_prime_kj": 19.1,
     "p_max": 827,
     "power_model_source": "wellness.sportInfo",
-    "vo2max": null,
-    "calculation_timestamp": "2026-11-30T10:39:28.093406",
+    "vo2max": 52.0,
+    "calculation_timestamp": "2026-11-30T23:44:37.896163",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 8,
-      "activities_28d": 21,
+      "activities_7d": 9,
+      "activities_28d": 22,
       "planned_workouts_7d": 10,
       "ftp_history_days": {
         "indoor": 0,
@@ -758,6 +770,111 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "i216557323",
+      "date": "2026-11-30T16:55:17",
+      "type": "TrailRun",
+      "name": "Affoltern am Albis Trail Running",
+      "duration_hours": 0.54,
+      "duration_formatted": "32m41s",
+      "distance_km": 5.34,
+      "tss": 36,
+      "intensity_factor": 81.232864,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": 143,
+      "max_hr": 168,
+      "avg_cadence": 78.7085,
+      "avg_speed": 9.8,
+      "avg_speed_unit": "KPH",
+      "max_speed": 12.5,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": 23.934385,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "BFT",
+      "work_kj": null,
+      "calories": 405,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": 111.59628,
+      "display": {
+        "distance": {
+          "value": 5.34,
+          "unit": "km"
+        },
+        "elevation": {
+          "value": 112,
+          "unit": "m"
+        },
+        "avg_speed": {
+          "value": 9.8,
+          "unit": "km/h"
+        },
+        "max_speed": {
+          "value": 12.5,
+          "unit": "km/h"
+        }
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 707,
+          "z2_time": 982,
+          "z3_time": 273,
+          "z4_time": 0,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        }
+      },
+      "has_intervals": true,
+      "has_dfa": false,
+      "terrain_summary": {
+        "source": "activity_streams",
+        "total_distance_km": 5.5,
+        "total_elevation_m": 96,
+        "elevation_per_km": 17.5,
+        "course_character": "rolling",
+        "max_grade_pct": 13.2,
+        "grade_distribution": {
+          "flat_pct": 14.6,
+          "gentle_pct": 62.0,
+          "moderate_pct": 8.8,
+          "steep_pct": 14.6
+        },
+        "start_coords": [
+          47.28283,
+          8.45444
+        ],
+        "climbs": [],
+        "descents": [],
+        "display": {
+          "total_distance": {
+            "value": 5.5,
+            "unit": "km"
+          },
+          "total_elevation": {
+            "value": 96,
+            "unit": "m"
+          },
+          "elevation_per_distance": {
+            "value": 18,
+            "unit": "m/km"
+          }
+        }
+      },
+      "weather_status": "unavailable"
+    },
     {
       "id": "21173436145",
       "date": "2026-11-30T07:18:58",
@@ -3234,7 +3351,7 @@
       "sleep_score": 72.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
-      "vo2max": null,
+      "vo2max": 52.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -3251,7 +3368,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 103,
+      "steps": 9542,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3399,10 +3516,10 @@
     "bail_no_match": 8
   },
   "weekly_summary": {
-    "total_training_hours": 2.02,
-    "total_training_formatted": "2h1m",
-    "total_tss": 123,
-    "activities_count": 8,
+    "total_training_hours": 2.57,
+    "total_training_formatted": "2h33m",
+    "total_tss": 159,
+    "activities_count": 9,
     "avg_hrv": 42.0,
     "avg_resting_hr": 53.7
   },
