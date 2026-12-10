@@ -1,32 +1,10 @@
 {
-  "generated_at": "2026-12-09T12:32:40.399654",
+  "generated_at": "2026-12-10T03:43:36.463746",
   "version": "3.117",
   "script_hash": "ab26e5fd38f4",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i214590031",
-      "date": "2026-11-25",
-      "start_datetime": "2026-11-25T17:13:09",
-      "type": "VirtualRide",
-      "name": "Evening Easy Aerobic Spin",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1841,
-          "avg_power": 138,
-          "max_power": 306,
-          "avg_hr": 123,
-          "max_hr": 135,
-          "avg_cadence": 91.41827,
-          "zone": 1,
-          "training_load": 13.877066,
-          "decoupling": 9.854747
-        }
-      ]
-    },
     {
       "activity_id": "i215446972",
       "date": "2026-11-27",
