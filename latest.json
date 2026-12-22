@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-22T04:18:42.797062",
+    "last_updated": "2026-12-22T11:59:00.767349",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.117"
@@ -119,10 +119,10 @@
     "priority": 1,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 34.2,
-        "delta_pct": null
+        "status": "amber",
+        "value": 28.0,
+        "baseline_7d": 33.3,
+        "delta_pct": -15.9
       },
       "rhr": {
         "status": "amber",
@@ -131,25 +131,25 @@
         "delta_bpm": 3.9
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "amber",
+        "hours": 5.02,
+        "quality": 4
       },
       "acwr": {
         "status": "red",
         "value": 1.84
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 1.17
+        "status": "green",
+        "value": 0.79,
+        "value_yesterday": 1.2
       }
     },
     "signal_summary": {
-      "green": 0,
-      "amber": 1,
+      "green": 1,
+      "amber": 3,
       "red": 1,
-      "unavailable": 3
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Base",
@@ -285,11 +285,11 @@
         }
       },
       "resting_hr": 59,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_score": null,
+      "hrv": 28.0,
+      "sleep_quality": 4,
+      "sleep_hours": 5.02,
+      "sleep_formatted": "5h1m",
+      "sleep_score": 37.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -306,7 +306,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 456,
+      "steps": 939,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -318,13 +318,13 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 1.17,
-    "hrv_baseline_7d": 34.2,
+    "recovery_index": 0.79,
+    "recovery_index_yesterday": 1.2,
+    "hrv_baseline_7d": 33.3,
     "rhr_baseline_7d": 55.1,
-    "hrv_baseline_28d": 38.5,
+    "hrv_baseline_28d": 38.1,
     "rhr_baseline_28d": 53.8,
-    "latest_hrv": null,
+    "latest_hrv": 28.0,
     "latest_rhr": 59,
     "acwr": 1.84,
     "acwr_interpretation": "danger",
@@ -337,7 +337,7 @@
     "multi_sport_detected": true,
     "strain": 134.0,
     "stress_tolerance": 2.7,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 3.4,
     "tss_7d_total": 267.0,
     "tss_28d_total": 582.0,
     "zone_distribution_7d": {
@@ -689,9 +689,9 @@
     "p_max": 814,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-22T04:18:42.796076",
+    "calculation_timestamp": "2026-12-22T11:59:00.766409",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 4,
       "activities_28d": 25,
@@ -3093,12 +3093,12 @@
         "weight": null
       },
       "resting_hr": 59,
-      "hrv_rmssd": null,
+      "hrv_rmssd": 28.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 5.02,
+      "sleep_formatted": "5h1m",
+      "sleep_quality": 4,
+      "sleep_score": 37.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": null,
@@ -3118,7 +3118,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 456,
+      "steps": 939,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3268,7 +3268,7 @@
     "total_training_formatted": "3h10m",
     "total_tss": 267,
     "activities_count": 4,
-    "avg_hrv": 34.2,
+    "avg_hrv": 33.3,
     "avg_resting_hr": 55.1
   },
   "race_calendar": {
