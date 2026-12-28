@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-28T01:14:03.083404",
+    "last_updated": "2026-12-28T08:19:55.671299",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.117"
@@ -119,30 +119,30 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 35.7,
-        "delta_pct": null
+        "status": "green",
+        "value": 37.0,
+        "baseline_7d": 35.9,
+        "delta_pct": 3.1
       },
       "rhr": {
         "status": "green",
-        "value": 56,
-        "baseline_7d": 54.3,
-        "delta_bpm": 1.7
+        "value": 55,
+        "baseline_7d": 54.1,
+        "delta_bpm": 0.9
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "green",
+        "hours": 7.95,
+        "quality": 2
       },
       "acwr": {
         "status": "green",
         "value": 0.35
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 0.93
+        "status": "green",
+        "value": 1.01,
+        "value_yesterday": 0.92
       },
       "tsb": {
         "status": "green",
@@ -150,10 +150,10 @@
       }
     },
     "signal_summary": {
-      "green": 3,
+      "green": 6,
       "amber": 0,
       "red": 0,
-      "unavailable": 3
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Base",
@@ -163,7 +163,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 3 green, 0 amber (threshold 2), 0 red.",
+    "reason": "P3 green light. 6 green, 0 amber (threshold 2), 0 red.",
     "alarm_refs": []
   },
   "history": {
@@ -250,12 +250,12 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 56,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_score": null,
+      "resting_hr": 55,
+      "hrv": 37.0,
+      "sleep_quality": 2,
+      "sleep_hours": 7.95,
+      "sleep_formatted": "7h57m",
+      "sleep_score": 81.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -272,7 +272,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 180,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -284,14 +284,14 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 0.93,
-    "hrv_baseline_7d": 35.7,
-    "rhr_baseline_7d": 54.3,
+    "recovery_index": 1.01,
+    "recovery_index_yesterday": 0.92,
+    "hrv_baseline_7d": 35.9,
+    "rhr_baseline_7d": 54.1,
     "hrv_baseline_28d": 37.1,
     "rhr_baseline_28d": 53.8,
-    "latest_hrv": null,
-    "latest_rhr": 56,
+    "latest_hrv": 37.0,
+    "latest_rhr": 55,
     "acwr": 0.35,
     "acwr_interpretation": "undertraining",
     "monotony": 0.38,
@@ -303,7 +303,7 @@
     "multi_sport_detected": false,
     "strain": 17.0,
     "stress_tolerance": 0.4,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 0.5,
     "tss_7d_total": 46.0,
     "tss_28d_total": 521.0,
     "zone_distribution_7d": {
@@ -620,7 +620,7 @@
           "race_proximity": null,
           "next_week_load": null,
           "plan_coverage_current_week": 1.0,
-          "plan_coverage_next_week": 0.0
+          "plan_coverage_next_week": 1.0
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -653,9 +653,9 @@
     "p_max": 810,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-28T01:14:03.082514",
+    "calculation_timestamp": "2026-12-28T08:19:55.670354",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 1,
       "activities_28d": 19,
@@ -2544,13 +2544,13 @@
       "display": {
         "weight": null
       },
-      "resting_hr": 56,
-      "hrv_rmssd": null,
+      "resting_hr": 55,
+      "hrv_rmssd": 37.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 7.95,
+      "sleep_formatted": "7h57m",
+      "sleep_quality": 2,
+      "sleep_score": 81.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": null,
@@ -2570,7 +2570,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 180,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2650,23 +2650,92 @@
       "workout_summary": null,
       "has_terrain": false,
       "description": "An exceptionally long Endurance zone ride pushing endurance boundaries to maximize aerobic adaptations fat metabolism and mental resilience for very long events.\n\n\n\n\n\n- 5m 48% intensity=warmup\n- 82m 68% \n- 3m 47% intensity=cooldown"
+    },
+    {
+      "id": 174620893,
+      "date": "2027-01-04",
+      "name": "Pedal Polisher #5",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 30,
+      "duration_hours": 0.83,
+      "duration_formatted": "50m",
+      "workout_summary": "2m @96W | 1m @132W | 1m @156W | 1m @180W | 15s @240W | 1m45s @96W | 19 \u00d7 1m @120W | 3\u00d73m @180W / 3m rec | 1m @120W | 5m @96W",
+      "has_terrain": false,
+      "indoor": true,
+      "description": "An Endurance zone ride incorporating specific cadence drills (e.g. high cadence low cadence single-leg) to improve pedaling efficiency and neuromuscular coordination.\n\n\n\n\n\n- 2m 40% intensity=warmup\n- 1m 55% intensity=warmup\n- 1m 65% intensity=warmup\n- 1m 75% intensity=warmup\n- 15s 100% intensity=warmup\n- 1m 45s 40% intensity=warmup\n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 1m 50% \n- 3m 75% \n- 3m 65% \n- 3m 75% \n- 3m 65% \n- 3m 75% \n- 3m 65% \n- 1m 50% \n- 5m 40% intensity=cooldown"
+    },
+    {
+      "id": 174620894,
+      "date": "2027-01-05",
+      "name": "Smooth Operator #5",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 37,
+      "duration_hours": 0.92,
+      "duration_formatted": "55m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "indoor": true,
+      "description_preview": "An Endurance zone ride with a strong emphasis on maintaining good form and efficient pedal stroke. Incorporates skill development within an aerobic effort.\n- 2m 40% intensity=warmup\n- 1m 55% intensity=warmup"
+    },
+    {
+      "id": 174620896,
+      "date": "2027-01-06",
+      "name": "Mindful Miles",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 21,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "indoor": true,
+      "description_preview": "A very easy spin with a focus on mental recovery mindfulness enjoying the surroundings and detaching from structured training stress.\n- 3m 40% intensity=warmup\n- 2m 55% intensity=warmup"
+    },
+    {
+      "id": 174620898,
+      "date": "2027-01-08",
+      "name": "Endurance Metronome",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 43,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "indoor": true,
+      "description_preview": "An Endurance zone ride focusing on establishing and maintaining a consistent sustainable rhythm. Good for developing a feel for aerobic pacing.\n- 3m 40% intensity=warmup\n- 2m 55% intensity=warmup"
+    },
+    {
+      "id": 174620899,
+      "date": "2027-01-09",
+      "name": "Ultra Endurance Explorer",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 79,
+      "duration_hours": 1.83,
+      "duration_formatted": "1h50m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "An exceptionally long Endurance zone ride pushing endurance boundaries to maximize aerobic adaptations fat metabolism and mental resilience for very long events.\n- 5m 48% intensity=warmup\n- 102m 67%"
     }
   ],
   "workout_summary_stats": {
-    "attempted": 5,
-    "success": 0,
+    "attempted": 10,
+    "success": 1,
     "patternA": 0,
-    "patternB": 0,
+    "patternB": 1,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 5
+    "bail_no_match": 9
   },
   "weekly_summary": {
     "total_training_hours": 0.8,
     "total_training_formatted": "48m",
     "total_tss": 46,
     "activities_count": 1,
-    "avg_hrv": 35.7,
-    "avg_resting_hr": 54.3
+    "avg_hrv": 35.9,
+    "avg_resting_hr": 54.1
   },
   "race_calendar": {
     "next_race": null,
