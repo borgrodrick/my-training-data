@@ -73,7 +73,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2027-01-01T18:02:08.634616",
+    "last_updated": "2027-01-01T23:45:22.188928",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.117"
@@ -325,7 +325,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 2084,
+      "steps": 6916,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -542,53 +542,6 @@
         },
         "weight_kg": 78.7,
         "weight_source": "athlete_profile",
-        "rowing": {
-          "anchors": {
-            "60s": {
-              "actual_watts": 110,
-              "actual_wpkg": 1.4,
-              "actual_hr": 153,
-              "pct_lthr": 90.0,
-              "source": "observed"
-            },
-            "120s": {
-              "actual_watts": 100,
-              "actual_wpkg": 1.27,
-              "actual_hr": 152,
-              "pct_lthr": 89.4,
-              "source": "observed"
-            },
-            "300s": {
-              "actual_watts": 92,
-              "actual_wpkg": 1.17,
-              "actual_hr": 149,
-              "pct_lthr": 87.6,
-              "source": "observed"
-            },
-            "600s": {
-              "actual_watts": 86,
-              "actual_wpkg": 1.09,
-              "actual_hr": 143,
-              "pct_lthr": 84.1,
-              "source": "observed"
-            },
-            "1200s": {
-              "actual_watts": 73,
-              "actual_wpkg": 0.93,
-              "actual_hr": 127,
-              "pct_lthr": 74.7,
-              "source": "observed"
-            },
-            "1800s": {
-              "actual_watts": null,
-              "actual_wpkg": null,
-              "actual_hr": null,
-              "pct_lthr": null,
-              "source": null
-            }
-          },
-          "coverage_ratio": 0.83
-        },
         "cycling": {
           "anchors": {
             "300s": {
@@ -681,6 +634,53 @@
           "w_prime_used": 24786,
           "ftp_staleness_days": 156,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
+        },
+        "rowing": {
+          "anchors": {
+            "60s": {
+              "actual_watts": 110,
+              "actual_wpkg": 1.4,
+              "actual_hr": 153,
+              "pct_lthr": 90.0,
+              "source": "observed"
+            },
+            "120s": {
+              "actual_watts": 100,
+              "actual_wpkg": 1.27,
+              "actual_hr": 152,
+              "pct_lthr": 89.4,
+              "source": "observed"
+            },
+            "300s": {
+              "actual_watts": 92,
+              "actual_wpkg": 1.17,
+              "actual_hr": 149,
+              "pct_lthr": 87.6,
+              "source": "observed"
+            },
+            "600s": {
+              "actual_watts": 86,
+              "actual_wpkg": 1.09,
+              "actual_hr": 143,
+              "pct_lthr": 84.1,
+              "source": "observed"
+            },
+            "1200s": {
+              "actual_watts": 73,
+              "actual_wpkg": 0.93,
+              "actual_hr": 127,
+              "pct_lthr": 74.7,
+              "source": "observed"
+            },
+            "1800s": {
+              "actual_watts": null,
+              "actual_wpkg": null,
+              "actual_hr": null,
+              "pct_lthr": null,
+              "source": null
+            }
+          },
+          "coverage_ratio": 0.83
         }
       },
       "dfa_a1_profile": null
@@ -756,7 +756,7 @@
     "p_max": 808,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2027-01-01T18:02:08.633715",
+    "calculation_timestamp": "2027-01-01T23:45:22.188059",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -2927,7 +2927,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 2084,
+      "steps": 6916,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
